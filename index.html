@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda Elegante</title>
+
+  <!-- Google Fonts: -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unna:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">Tienda Elegante</h1>
+      <nav>
+        <ul class="nav-lista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#reseñas">Reseñas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h2>Essentials for a cold winter</h2>
+        <p>Discover Autumn Winter 2021</p>
+        <a href="#productos" class="btn-principal">Shop Now</a>
+      </div>
+    </section>
+
+    <section id="nosotros" class="seccion-blanca">
+      <div class="contenedor">
+        <h2>Sobre Nosotros</h2>
+        <p>Somos una tienda que busca combinar elegancia y sostenibilidad. Cada prenda tiene historia.</p>
+      </div>
+    </section>
+
+    <section id="productos" class="seccion-oscura">
+      <div class="contenedor">
+        <h2>Nuestros Productos</h2>
+        <div class="productos-grid">
+          <div class="card">
+            <img src="C:\Users\laraf\Downloads\abrigo corto con bufanda.jpg" alt="Abrigo corto con bufanda">
+            <h3>Abrigo corto con bufanda</h3>
+            <p class="precio">$100.500</p>
+            <a href="#" class="btn-secundario">Ver más</a>
+          </div>
+          <div class="card">
+            <img src="img/jean1.jpg" alt="Jean clásico">
+            <h3>Jean Clásico</h3>
+            <p class="precio">$12.000</p>
+            <a href="#" class="btn-secundario">Ver más</a>
+          </div>
+          <div class="card">
+            <img src="img/buzo1.jpg" alt="Buzo oversize">
+            <h3>Buzo Oversize</h3>
+            <p class="precio">$14.000</p>
+            <a href="#" class="btn-secundario">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reseñas" class="seccion-blanca">
+      <div class="contenedor">
+        <h2>Reseñas</h2>
+        <div class="grid-reseñas">
+          <div class="reseña">“Excelente calidad y atención 👌” — Sofía</div>
+          <div class="reseña">“Llegó rápido y me encantó la ropa 🖤” — Tomás</div>
+          <div class="reseña">“Todo muy lindo, súper recomendable 👕” — Valen</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion-oscura">
+      <div class="contenedor">
+        <h2>Contacto</h2>
+        <form action="https://formspree.io/f/tu_codigo_aqui" method="POST" class="form-contacto">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+          <button type="submit" class="btn-principal">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <p>&copy; 2025 Tienda Elegante — Todos los derechos reservados</p>
+    </div>
+  </footer>
+</body>
+</html>
